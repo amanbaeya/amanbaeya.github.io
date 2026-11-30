@@ -1,24 +1,24 @@
 {
   "worlds": [
 	{
-      "name": "Dino World",
-      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/nowod.jpg",
-      "file": "https://github.com/amanbaeya/anabae/releases/download/kurawa/nowod.mcworld"
-    },
-	{
       "name": "Dragon World",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/nagrok.jpg",
       "file": "https://github.com/amanbaeya/anabae/releases/download/kurawa/nagrok.mcworld"
     },
 	{
-      "name": "Eater Sea Monster",
-      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/eater.jpg",
-      "file": "https://github.com/amanbaeya/anabae/releases/download/kurawa/eater.mcworld"
+      "name": "Animal World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
     },
 	{
-      "name": "Verity",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/minvery.jpg",
+      "name": "Verity Smile",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/lokver.jpg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
+    },
+	{
+      "name": "Ben 10 Watch",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.mcworld"
     },
 	{
       "name": "One Block",
@@ -241,11 +241,6 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/merque.mcworld"
     },
 	{
-      "name": "Animal World",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
-    },
-	{
       "name": "Titan Toilet",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/toimul.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster1.mcworld"
@@ -289,11 +284,6 @@
       "name": "Iron Hero",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/inventa.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/herocraftmap1.mcworld"
-    },
-	{
-      "name": "Alien Watch",
-      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/beluh.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/alisepu.mcworld"
     },
 	{
       "name": "Shinobi Ninja",
@@ -354,6 +344,11 @@
       "name": "The 99 Night in forest",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/nightforest.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/nightforest.mcworld"
+    },
+	{
+      "name": "Eater Sea Monster",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/eater.jpg",
+      "file": "https://github.com/amanbaeya/anabae/releases/download/kurawa/eater.mcworld"
     },
 	{
       "name": "The Boiled One",
