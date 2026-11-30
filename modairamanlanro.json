@@ -1,9 +1,24 @@
 {
   "worlds": [
 	{
-      "name": "Animal World",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
+      "name": "Farm Ville",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/farmvil.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/farmvil.mcworld"
+    },
+	{
+      "name": "Delux Life",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/delulife.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/delulife.mcworld"
+    },
+	{
+      "name": "Verity Smile",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/lokver.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
+    },
+	{
+      "name": "Ben 10 Watch",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.mcworld"
     },
 	{
       "name": "Realistic modern house",
@@ -11,34 +26,9 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/reamodhou.mcworld"
     },
 	{
-      "name": "Farm Ville",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/farmvil.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/farmvil.mcworld"
-    },
-	{
       "name": "Furniture Modern House",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/furnimohou.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/furnimohou.mcworld"
-    },
-	{
-      "name": "Nuansa Indonesia",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuandon.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuandon.mcworld"
-    },
-	{
-      "name": "Bus Pariwisata",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mizubus.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/mizubus.mcworld"
-    },
-	{
-      "name": "Nuansa Ramadhan",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuanramad.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuanramad.mcworld"
-    },
-	{
-      "name": "Kereta Kota MeyKorta",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
     },
 	{
       "name": "Snowy Village",
@@ -66,11 +56,6 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pertheis.mcworld"
     },
 	{
-      "name": "Delux Life",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/delulife.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/delulife.mcworld"
-    },
-	{
       "name": "F.R.I.E.N.D",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/frends.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/frends.mcworld"
@@ -79,6 +64,11 @@
       "name": "Zoo Tycoon",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/zotyco.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/zotyco.mcworld"
+    },
+	{
+      "name": "Animal World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
     },
 	{
       "name": "Cherry Blossoms House",
@@ -181,6 +171,26 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/worldadve.mcworld"
     },
 	{
+      "name": "Nuansa Indonesia",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuandon.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuandon.mcworld"
+    },
+	{
+      "name": "Bus Pariwisata",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mizubus.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/mizubus.mcworld"
+    },
+	{
+      "name": "Nuansa Ramadhan",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuanramad.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuanramad.mcworld"
+    },
+	{
+      "name": "Kereta Kota MeyKorta",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
+    },
+	{
       "name": "Upin Tadika Mesra",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
@@ -231,11 +241,6 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/herocraftmap1.mcworld"
     },
 	{
-      "name": "Alien Watch",
-      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/beluh.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/alisepu.mcworld"
-    },
-	{
       "name": "Shinobi Ninja",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/noko.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/shinin.mcworld"
@@ -259,11 +264,6 @@
       "name": "Spongeland Adventure",
       "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/spongela.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/spongela.mcworld"
-    },
-	{
-      "name": "Verity",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/minvery.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
     },
 	{
       "name": "Titan Toilet",
