@@ -1,9 +1,14 @@
 {
   "worlds": [
 	{
-      "name": "Verity",
+      "name": "Verity Horror",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/verity.jpg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
+    },
+	{
+      "name": "Anime Cat House",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/catcraft.mcworld"
     },
 	{
       "name": "One Block",
@@ -34,11 +39,6 @@
       "name": "Find the Button",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/finbuto.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/finbuto.mcworld"
-    },
-	{
-      "name": "Anime Cat House",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/catcraft.mcworld"
     },
 	{
       "name": "ANIMALS PRO",
@@ -91,11 +91,6 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/worldadve.mcworld"
     },
 	{
-      "name": "Upin Tadika Mesra",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
-    },
-	{
       "name": "Jeepney Adventure",
       "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/fijepney.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/fijepney.mcworld"
@@ -104,6 +99,21 @@
       "name": "Spongeland Adventure",
       "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/spongela.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/spongela.mcworld"
+    },
+	{
+      "name": "Dragon World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/drawod.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/drawod.mcworld"
+    },
+	{
+      "name": "Pixelmon",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/pokis.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pokis.mcworld"
+    },
+	{
+      "name": "Dino World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/dinwor.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/dinwor.mcworld"
     },
 	{
       "name": "Titan Toilet",
@@ -124,21 +134,6 @@
       "name": "Gundam Robo",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/gunrobo.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/gunrobo.mcworld"
-    },
-	{
-      "name": "Dragon World",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/drawod.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/drawod.mcworld"
-    },
-	{
-      "name": "Pixelmon",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/pokis.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pokis.mcworld"
-    },
-	{
-      "name": "Dino World",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/dinwor.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/dinwor.mcworld"
     },
 	{
       "name": "Iron Hero",
@@ -286,9 +281,34 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/anwaifu.mcworld"
     },
 	{
+      "name": "Upin Tadika Mesra",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
+    },
+	{
       "name": "Chinese Mythology",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/chimitho.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/chimitho.mcworld"
+    },
+	{
+      "name": "Nuansa Indonesia",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuandon.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuandon.mcworld"
+    },
+	{
+      "name": "Bus Pariwisata",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mizubus.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/mizubus.mcworld"
+    },
+	{
+      "name": "Nuansa Ramadhan",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuanramad.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuanramad.mcworld"
+    },
+	{
+      "name": "Kereta Kota MeyKorta",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
     },
 	{
       "name": "Pirates Of The Caribbean",
@@ -358,6 +378,11 @@
   ],
   "addons": [
 	{
+      "name": "Steal Brainrot",
+      "image": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/stealbrain.jpg",
+      "file": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/stealbrain.mcaddon"
+    },
+	{
       "name": "Verity",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/verzot.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/verzot.mcaddon"
@@ -401,11 +426,6 @@
       "name": "SKIBITOI v.27",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/titanali.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/nangka/titanali.mcaddon"
-    },
-	{
-      "name": "Steal Brainrot",
-      "image": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/stealbrain.jpg",
-      "file": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/stealbrain.mcaddon"
     },
 	{
       "name": "Iron Hero",
