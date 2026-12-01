@@ -86,11 +86,6 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/worldadve.mcworld"
     },
 	{
-      "name": "Upin Tadika Mesra",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
-    },
-	{
       "name": "Jeepney Adventure",
       "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/fijepney.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/fijepney.mcworld"
@@ -281,9 +276,34 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/anwaifu.mcworld"
     },
 	{
+      "name": "Upin Tadika Mesra",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
+    },
+	{
       "name": "Chinese Mythology",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/chimitho.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/chimitho.mcworld"
+    },
+	{
+      "name": "Nuansa Indonesia",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuandon.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuandon.mcworld"
+    },
+	{
+      "name": "Bus Pariwisata",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mizubus.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/mizubus.mcworld"
+    },
+	{
+      "name": "Nuansa Ramadhan",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuanramad.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuanramad.mcworld"
+    },
+	{
+      "name": "Kereta Kota MeyKorta",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
     },
 	{
       "name": "Pirates Of The Caribbean",
