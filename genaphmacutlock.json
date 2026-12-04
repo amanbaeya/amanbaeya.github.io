@@ -1,0 +1,11 @@
+{
+  "Earning": [
+    {
+	  "admob_inters": "ca-app-pub-9684445798156984/",
+	  "unity_inter": "Interstitial_Android",
+      "unity_games": "xxxxxxx",
+	  "latest_version": "1",
+	  "play_store_url": "https://play.google.com/store/apps/details?id=com.buygendev.buygentextpad"
+    }
+  ]
+}
