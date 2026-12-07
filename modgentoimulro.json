@@ -11,7 +11,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/titanali.mcworld"
     },
     {
-      "name": "Titan Toilet Vs Shin",
+      "name": "Toilet Vs Shin",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/sontoil.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster2.mcworld"
     },
@@ -19,6 +19,21 @@
       "name": "Gundam Robo",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/gunrobo.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/gunrobo.mcworld"
+    },
+	{
+      "name": "Ben 10 Watch",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.mcworld"
+    },
+	{
+      "name": "Verity Smile",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/lokver.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
+    },
+	{
+      "name": "Stitch Lilo",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.mcworld"
     },
 	{
       "name": "Mega construction",
@@ -181,7 +196,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster3.mcworld"
     },
 	{
-      "name": "Spunky Magic Beats",
+      "name": "Spunky Beats",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/spunkymagic.png",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/spunkymagic.mcworld"
     },
@@ -196,7 +211,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/delulife.mcworld"
     },
 	{
-      "name": "Realistic modern house",
+      "name": "Realistic modern",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/reamodhou.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/reamodhou.mcworld"
     },
@@ -206,12 +221,12 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/farmvil.mcworld"
     },
 	{
-      "name": "Furniture Modern House",
+      "name": "Furniture Modern",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/furnimohou.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/furnimohou.mcworld"
     },
 	{
-      "name": "Snowy Village Ori",
+      "name": "Snowy Village",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/snowvil.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/snowvil.mcworld"
     },
@@ -221,7 +236,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/kingcret.mcworld"
     },
 	{
-      "name": "Dantdm's Hardcore re-creation",
+      "name": "Dantdm's Hardcore",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/danrecreac.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/danrecreac.mcworld"
     },
@@ -246,17 +261,17 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/zotyco.mcworld"
     },
 	{
-      "name": "Pink House",
+      "name": "Kawaii House",
       "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/pinkrum.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pinkrum.mcworld"
     },
 	{
-      "name": "Pink Mansion",
+      "name": "Kawaii Mansion",
       "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/piksion.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/piksion.mcworld"
     },
 	{
-      "name": "Cherry Blossoms House",
+      "name": "Cherry Blossoms",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/cherhous.jpeg",
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/cherhous.mcworld"
     },
@@ -276,14 +291,14 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/anwaifu.mcworld"
     },
 	{
-      "name": "Upin Tadika Mesra",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
-    },
-	{
       "name": "Chinese Mythology",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/chimitho.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/chimitho.mcworld"
+    },
+	{
+      "name": "Upin Tadika Mesra",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
     },
 	{
       "name": "Nuansa Indonesia",
@@ -314,11 +329,6 @@
       "name": "The Mimicer Horror",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/mimicer.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/mimicer.mcworld"
-    },
-	{
-      "name": "Verity Horror",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/verity.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
     },
 	{
       "name": "Morph Into Mutants",
