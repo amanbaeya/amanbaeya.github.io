@@ -1,7 +1,7 @@
 {
   "worlds": [
 	{
-      "name": "Stitch Lilo Fun",
+      "name": "Stitch Lilo",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.jpg",
       "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.mcworld"
     },
@@ -544,13 +544,18 @@
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/oreuidark.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/oreuidark.mcaddon"
     },
+	{
+      "name": "Vibrancy Cat Visuals",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/vibcatro.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/vibcatro.mcpack"
+    },
     {
       "name": "No lag shader",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/nolagsader.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/nolagsader.mcaddon"
     },
 	{
-      "name": "Instant House Mod",
+      "name": "Instant House",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/instahous.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/instahous.mcaddon"
     },
@@ -580,19 +585,139 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/asmc_shaders.mcaddon"
     },
 	{
-      "name": "Classic resource pack",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/classic.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/classic.mcaddon"
+      "name": "AF Reimagined",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/afraima.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/afraima.mcpack"
+    },
+	{
+      "name": "AF Truly Default",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/aftruly.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/aftruly.mcpack"
+    },
+	{
+      "name": "Better Foliage",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/baterfol.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/baterfol.mcpack"
+    },
+	{
+      "name": "AziFy Natural",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/azfnatu.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/azfnatu.mcpack"
+    },
+	{
+      "name": "Brazz Shader",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/brazshade.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/brazshade.mcpack"
+    },
+	{
+      "name": "Dark Mode Theme",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/darktem.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/darktem.mcpack"
+    },
+	{
+      "name": "Faithful Port",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/fatfupor.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/fatfupor.mcpack"
+    },
+	{
+      "name": "Glow Em All",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/glowal.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/glowal.mcpack"
+    },
+	{
+      "name": "LEGENDARY PBR LOW",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/legenbed.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/legenbed.mcpack"
+    },
+	{
+      "name": "NEWB X DAWN",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxdawn.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxdawn.mcpack"
+    },
+	{
+      "name": "Prime-s-HD-",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/primhde.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/primhde.mcpack"
+    },
+	{
+      "name": "Newb X Dragon Comp",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxdragco.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxdragco.mcpack"
+    },
+	{
+      "name": "RDAK SHADERS",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/rdakshad.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/rdakshad.mcpack"
+    },
+	{
+      "name": "NEWB X UNWIND",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxunw.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxunw.mcpack"
+    },
+	{
+      "name": "Realistic Debo",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/realdabo.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/realdabo.mcpack"
+    },
+	{
+      "name": "Trailer Graphics",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/traegraf.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/traegraf.mcpack"
+    },
+	{
+      "name": "Shader Remastered",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/novremaster.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/novremaster.mcpack"
+    },
+	{
+      "name": "NXM Default",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/nxmdefa.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/nxmdefa.mcpack"
+    },
+	{
+      "name": "R135 Shaders RD",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/robopo.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/robopo.mcpack"
+    },
+	{
+      "name": "Realism-Visual",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/relmavis.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/relmavis.mcpack"
+    },
+	{
+      "name": "Ultra Anime Texture",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimtex.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimtex.mcpack"
+    },
+	{
+      "name": "REALISM HD",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/realhade.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/realhade.mcpack"
+    },
+	{
+      "name": "Ultra Horror",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulhorko.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulhorko.mcpack"
+    },
+	{
+      "name": "Visuals Extreme",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/visuaexro.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/visuaexro.mcpack"
+    },
+	{
+      "name": "NEWB-x-ALE",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxaleo.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxaleo.mcpack"
     },
 	{
       "name": "F8thful",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/f8.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/f8.mcaddon"
+      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/f8.mcpack"
     },
     {
       "name": "Barebones",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/barebons.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/barebons.mcaddon"
+      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/barebons.mcpack"
     }
   ],
   "skins": [
@@ -600,6 +725,11 @@
       "name": "Legend",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/legend.jpg",
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
+    },
+	{
+      "name": "Superhero",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/herski.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/herski.mcpack"
     },
 	{
       "name": "Alien Hero",
@@ -610,6 +740,11 @@
       "name": "1000+ Skins",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/cepeskir.jpg",
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/cepeskir.mcpack"
+    },
+	{
+      "name": "Ultra Anime",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimsk.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
     },
 	{
       "name": "Youtuber Skins",
