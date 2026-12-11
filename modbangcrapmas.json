@@ -16,29 +16,64 @@
       "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.mcworld"
     },
 	{
-      "name": "Realistic modern house",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/reamodhou.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/reamodhou.mcworld"
+      "name": "Anime Cat House",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/catcraft.mcworld"
     },
 	{
-      "name": "Farm Ville",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/farmvil.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/farmvil.mcworld"
+      "name": "Verity Smile",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/lokver.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
     },
 	{
-      "name": "Furniture Modern House",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/furnimohou.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/furnimohou.mcworld"
+      "name": "Alien Watch",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroko.mcworld"
     },
 	{
-      "name": "Mega construction",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mekostruk.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/mekostruk.mcworld"
+      "name": "One Block",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/stukotak.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/stukotak.mcworld"
+    },
+    {
+      "name": "Luckyblock Island",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/laskotak.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/laskotak.mcworld"
     },
 	{
-      "name": "Dragon World",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/drawod.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/drawod.mcworld"
+      "name": "Ultimate Skyblock",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/flykotak.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/flykotak.mcworld"
+    },
+	{
+      "name": "One Money Block",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/onemoney.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/onemoney.mcworld"
+    },
+	{
+      "name": "Find the Button",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/finbuto.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/finbuto.mcworld"
+    },
+	{
+      "name": "ANIMALS PRO",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/anmalpro.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/anmalpro.mcworld"
+    },
+	{
+      "name": "Avatar Legends",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/avlegen.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/avlegen.mcworld"
+    },
+	{
+      "name": "CANDY LAND",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/canland.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/canland.mcworld"
+    },
+	{
+      "name": "Firefighter Roleplay",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/firefigh.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/firefigh.mcworld"
     },
 	{
       "name": "Jurassic World",
@@ -64,6 +99,271 @@
       "name": "RealismCraft",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/realiscraft.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/realiscraft.mcworld"
+    },
+	{
+      "name": "Worlds of Adventure",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/worldadve.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/worldadve.mcworld"
+    },
+	{
+      "name": "Mega construction",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mekostruk.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/mekostruk.mcworld"
+    },
+	{
+      "name": "Realistic modern house",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/reamodhou.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/reamodhou.mcworld"
+    },
+	{
+      "name": "Cherry Blossoms House",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/cherhous.jpeg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/cherhous.mcworld"
+    },
+	{
+      "name": "Furniture Modern House",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/furnimohou.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/furnimohou.mcworld"
+    },
+	{
+      "name": "Farm Ville",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/farmvil.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/farmvil.mcworld"
+    },
+	{
+      "name": "Snowy Village",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/snowvil.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/snowvil.mcworld"
+    },
+	{
+      "name": "Kingdom Secrets",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/kingcret.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/kingcret.mcworld"
+    },
+	{
+      "name": "Dantdm's Hardcore",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/danrecreac.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/danrecreac.mcworld"
+    },
+	{
+      "name": "Pretty Kingdom",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/pretking.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pretking.mcworld"
+    },
+	{
+      "name": "The Perfect Heist",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/pertheis.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pertheis.mcworld"
+    },
+	{
+      "name": "Delux Life",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/delulife.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/delulife.mcworld"
+    },
+	{
+      "name": "Pink House",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/pinkrum.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pinkrum.mcworld"
+    },
+	{
+      "name": "Pink Mansion",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/piksion.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/piksion.mcworld"
+    },
+	{
+      "name": "Zoo Tycoon",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/zotyco.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/zotyco.mcworld"
+    },
+	{
+      "name": "Aphmau House",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/aphous.jpeg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/aphous.mcworld"
+    },
+	{
+      "name": "Animal World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
+    },
+	{
+      "name": "F.R.I.E.N.D",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/frends.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/frends.mcworld"
+    },
+	{
+      "name": "Dragon World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/drawod.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/drawod.mcworld"
+    },
+	{
+      "name": "Pixelmon",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/pokis.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pokis.mcworld"
+    },
+	{
+      "name": "Dino World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/dinwor.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/dinwor.mcworld"
+    },
+	{
+      "name": "Mermaid Quest",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/merque.jpeg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/merque.mcworld"
+    },
+	{
+      "name": "Anime Waifu",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/anwaifu.jpeg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/anwaifu.mcworld"
+    },
+	{
+      "name": "Demon Slayer",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/deslay.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/deslay.mcworld"
+    },
+	{
+      "name": "Spider Hero",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/termospanas1.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/herocraftmap2.mcworld"
+    },
+    {
+      "name": "Iron Hero",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/inventa.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/herocraftmap1.mcworld"
+    },
+	{
+      "name": "Shinobi Ninja",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/noko.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/shinin.mcworld"
+    },
+	{
+      "name": "Ninja Konoha",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/niad.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/nakon.mcworld"
+    },
+	{
+      "name": "Elemental Galaxi",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/bogalax.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/bogalax.mcworld"
+    },
+	{
+      "name": "Jeepney Adventure",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/fijepney.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/fijepney.mcworld"
+    },
+	{
+      "name": "Spongeland Adventure",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/spongela.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/spongela.mcworld"
+    },
+	{
+      "name": "Titan Toilet",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/toimul.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster1.mcworld"
+    },
+    {
+      "name": "Titan Toilet Vs Shin",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/sontoil.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster2.mcworld"
+    },
+	{
+      "name": "Ocean Monster",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/ocemons.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/ocemons.mcworld"
+    },
+	{
+      "name": "Playtime Battle",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/monster4.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster4.mcworld"
+    },
+	{
+      "name": "Italian Brainrot",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/monster3.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster3.mcworld"
+    },
+	{
+      "name": "Spunky Magic Beats",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/spunkymagic.png",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/spunkymagic.mcworld"
+    },
+	{
+      "name": "Dandy's World",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/rainbow2.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/rainbow2.mcworld"
+    },
+	{
+      "name": "Chinese Mythology",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/chimitho.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/chimitho.mcworld"
+    },
+	{
+      "name": "Upin Tadika Mesra",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
+    },
+	{
+      "name": "Kereta Kota MeyKorta",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
+    },
+	{
+      "name": "Pirates Of The Caribbean",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/piratcaribe.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/piratcaribe.mcworld"
+    },
+	{
+      "name": "ZombieTopia",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/zombietopia.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/zombietopia.mcworld"
+    },
+	{
+      "name": "Zombie Apocalypse",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/zomapoca.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/zomapoca.mcworld"
+    },
+	{
+      "name": "Scary Spunky",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/beatsepu.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/beatsepu.mcworld"
+    },
+	{
+      "name": "Dandy's Horror",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/denho.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/denho.mcworld"
+    },
+	{
+      "name": "The Mimicer Horror",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/mimicer.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/mimicer.mcworld"
+    },
+    {
+      "name": "The 99 Night in forest",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/nightforest.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/nightforest.mcworld"
+    },
+	{
+      "name": "The Boiled One",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/boilo.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/boilo.mcworld"
+    },
+	{
+      "name": "The Evil Nun",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/evilnun.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/evilnun.mcworld"
+    },
+	{
+      "name": "Granny Escape",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/granys.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/granys.mcworld"
+    },
+    {
+      "name": "Scary Smileman",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/smileman.png",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/smileman.mcworld"
+    },
+	{
+      "name": "Scary Mimic FNF",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/koleket/main/fmimic.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/fmimic.mcworld"
     }
   ],
   "addons": [
@@ -71,6 +371,11 @@
       "name": "Stitch Lilo",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitlor.jpg",
       "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitlor.mcaddon"
+    },
+	{
+      "name": "Animal Girls",
+      "image": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/animgir.jpg",
+      "file": "https://github.com/kodizar/awalberlalu/releases/download/skonpak/animgir.mcaddon"
     },
 	{
       "name": "Comes Alive",
@@ -83,14 +388,19 @@
       "file": "https://github.com/kodizar/awalberlalu/releases/download/skonpak/vilagirl.mcaddon"
     },
 	{
+      "name": "Verity Smile",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/verzot.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/verzot.mcaddon"
+    },
+	{
+      "name": "Alien 10 Watch",
+      "image": "https://raw.githubusercontent.com/elisjaenudin/kurupuk/main/beluh.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/benroto.mcaddon"
+    },
+	{
       "name": "Security Cameras",
       "image": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/scurcam.png",
       "file": "https://github.com/kodizar/awalberlalu/releases/download/skonpak/scurcam.mcaddon"
-    },
-	{
-      "name": "Animal Girls",
-      "image": "https://raw.githubusercontent.com/kodizar/awalberlalu/main/animgir.jpg",
-      "file": "https://github.com/kodizar/awalberlalu/releases/download/skonpak/animgir.mcaddon"
     },
 	{
       "name": "Aveo Dragon",
@@ -103,7 +413,37 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/woraniza.mcaddon"
     },
     {
-      "name": "Dinosurus Time addon",
+      "name": "Addon Boboiboy",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/bogalax.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/bogalax.mcaddon"
+    },
+	{
+      "name": "Demon S addon",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/deslay.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/deslay.mcaddon"
+    },
+	{
+      "name": "Goku DBZ addon",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/gokudon.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/gokudon.mcaddon"
+    },
+	{
+      "name": "Blue Dorae",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/doradon.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/doradon.mcaddon"
+    },
+	{
+      "name": "Anime Waifus",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/anwaifu.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/anwaifu.mcaddon"
+    },
+	{
+      "name": "Ex Mermaids",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/mermereq.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/mermereq.mcaddon"
+    },
+	{
+      "name": "Dinosurus Addon",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/dinoetim.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/dinoetim.mcaddon"
     },
@@ -117,15 +457,70 @@
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/vehimot.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/vehimot.mcaddon"
     },
+	{
+      "name": "Iron Hero",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/ironherzo.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/ironherzo.mcaddon"
+    },
     {
       "name": "Superheroes",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/superjay.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/superjay.mcaddon"
     },
+	{
+      "name": "Spider Hero",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/spiherzo.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/spiherzo.mcaddon"
+    },
+	{
+      "name": "Naruto Craft",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/narublok.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/narublok.mcaddon"
+    },
+	{
+      "name": "PokéMC Add-on",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/pokis.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/pokis.mcaddon"
+    },
     {
       "name": "Simple Guns",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/simguns.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/simguns.mcaddon"
+    },
+	{
+      "name": "SKIBIDI TOILET",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/skibitoido.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/skibitoido.mcaddon"
+    },
+    {
+      "name": "The Bloop",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/theblop.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/theblop.mcaddon"
+    },
+	{
+      "name": "Eater of seas",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/ethersea.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/ethersea.mcaddon"
+    },
+    {
+      "name": "Parasites",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/parasimon.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/parasimon.mcaddon"
+    },
+	{
+      "name": "Jackie FNAF Mimic",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/jackfnf.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/jackfnf.mcaddon"
+    },
+	{
+      "name": "The Mimicer Addon",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/mimidon.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/mimidon.mcaddon"
+    },
+	{
+      "name": "The Boiled One",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/theboione.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/theboione.mcaddon"
     }
   ],
   "textures": [
@@ -144,13 +539,18 @@
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/oreuidark.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/oreuidark.mcaddon"
     },
+	{
+      "name": "Vibrancy Cat Visuals",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/vibcatro.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/vibcatro.mcpack"
+    },
     {
       "name": "No lag shader",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/nolagsader.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/nolagsader.mcaddon"
     },
 	{
-      "name": "Instant House Mod",
+      "name": "Instant House",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/instahous.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/instahous.mcaddon"
     },
@@ -180,19 +580,139 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/asmc_shaders.mcaddon"
     },
 	{
-      "name": "Classic resource pack",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/classic.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/classic.mcaddon"
+      "name": "AF Reimagined",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/afraima.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/afraima.mcpack"
+    },
+	{
+      "name": "AF Truly Default",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/aftruly.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/aftruly.mcpack"
+    },
+	{
+      "name": "Better Foliage",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/baterfol.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/baterfol.mcpack"
+    },
+	{
+      "name": "AziFy Natural",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/azfnatu.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/azfnatu.mcpack"
+    },
+	{
+      "name": "Brazz Shader",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/brazshade.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/brazshade.mcpack"
+    },
+	{
+      "name": "Dark Mode Theme",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/darktem.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/darktem.mcpack"
+    },
+	{
+      "name": "Faithful Port",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/fatfupor.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/fatfupor.mcpack"
+    },
+	{
+      "name": "Glow Em All",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/glowal.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/glowal.mcpack"
+    },
+	{
+      "name": "LEGENDARY PBR LOW",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/legenbed.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/legenbed.mcpack"
+    },
+	{
+      "name": "NEWB X DAWN",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxdawn.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxdawn.mcpack"
+    },
+	{
+      "name": "Prime-s-HD-",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/primhde.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/primhde.mcpack"
+    },
+	{
+      "name": "Newb X Dragon Comp",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxdragco.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxdragco.mcpack"
+    },
+	{
+      "name": "RDAK SHADERS",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/rdakshad.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/rdakshad.mcpack"
+    },
+	{
+      "name": "NEWB X UNWIND",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxunw.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxunw.mcpack"
+    },
+	{
+      "name": "Realistic Debo",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/realdabo.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/realdabo.mcpack"
+    },
+	{
+      "name": "Trailer Graphics",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/traegraf.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/traegraf.mcpack"
+    },
+	{
+      "name": "Shader Remastered",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/novremaster.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/novremaster.mcpack"
+    },
+	{
+      "name": "NXM Default",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/nxmdefa.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/nxmdefa.mcpack"
+    },
+	{
+      "name": "R135 Shaders RD",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/robopo.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/robopo.mcpack"
+    },
+	{
+      "name": "Realism-Visual",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/relmavis.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/relmavis.mcpack"
+    },
+	{
+      "name": "Ultra Anime Texture",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimtex.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimtex.mcpack"
+    },
+	{
+      "name": "REALISM HD",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/realhade.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/realhade.mcpack"
+    },
+	{
+      "name": "Ultra Horror",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulhorko.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulhorko.mcpack"
+    },
+	{
+      "name": "Visuals Extreme",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/visuaexro.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/visuaexro.mcpack"
+    },
+	{
+      "name": "NEWB-x-ALE",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/newxaleo.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/newxaleo.mcpack"
     },
 	{
       "name": "F8thful",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/f8.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/f8.mcaddon"
+      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/f8.mcpack"
     },
     {
       "name": "Barebones",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/barebons.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/barebons.mcaddon"
+      "file": "https://github.com/manawangsa/sukropak/releases/download/selangseling/barebons.mcpack"
     }
   ],
   "skins": [
@@ -202,14 +722,24 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
     },
 	{
+      "name": "Superhero",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/herski.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/herski.mcpack"
+    },
+	{
+      "name": "Alien Hero",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/bensepul.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/bensepul.mcpack"
+    },
+	{
       "name": "1000+ Skins",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/cepeskir.jpg",
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/cepeskir.mcpack"
     },
 	{
-      "name": "Ben Alien Hero",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/bensepul.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/bensepul.mcpack"
+      "name": "Ultra Anime",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimsk.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
     },
 	{
       "name": "Youtuber Skins",
