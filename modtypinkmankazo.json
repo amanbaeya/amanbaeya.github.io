@@ -31,19 +31,14 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/aphous.mcworld"
     },
 	{
-      "name": "Comes Alive",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/comelife.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/nangka/comelife.mcworld"
-    },
-	{
       "name": "Zoo Tycoon",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/zotyco.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/zotyco.mcworld"
     },
 	{
-      "name": "Animal World",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
+      "name": "Anime Cat House",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/goroan/main/anincat.mcworld"
     },
 	{
       "name": "Verity Smile",
@@ -81,9 +76,9 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/finbuto.mcworld"
     },
 	{
-      "name": "Anime Cat House",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/catcraft.mcworld"
+      "name": "Animal World",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
     },
 	{
       "name": "ANIMALS PRO",
@@ -134,6 +129,11 @@
       "name": "Worlds of Adventure",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/worldadve.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/worldadve.mcworld"
+    },
+	{
+      "name": "Comes Alive",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/comelife.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/nangka/comelife.mcworld"
     },
 	{
       "name": "Farm Ville",
@@ -712,6 +712,11 @@
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
     },
 	{
+      "name": "Ultra Anime",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimsk.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
+    },
+	{
       "name": "1000+ Skins",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/cepeskir.jpg",
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/cepeskir.mcpack"
@@ -725,11 +730,6 @@
       "name": "Superhero",
       "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/herski.jpg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/herski.mcpack"
-    },
-	{
-      "name": "Ultra Anime",
-      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimsk.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
     },
 	{
       "name": "Youtuber Skins",
