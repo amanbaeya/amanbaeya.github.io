@@ -171,31 +171,6 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/worldadve.mcworld"
     },
 	{
-      "name": "Upin Tadika Mesra",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
-    },
-	{
-      "name": "Nuansa Indonesia",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuandon.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuandon.mcworld"
-    },
-	{
-      "name": "Bus Pariwisata",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mizubus.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/mizubus.mcworld"
-    },
-	{
-      "name": "Nuansa Ramadhan",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuanramad.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuanramad.mcworld"
-    },
-	{
-      "name": "Kereta Kota MeyKorta",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
-    },
-	{
       "name": "Mega construction",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/mekostruk.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/mekostruk.mcworld"
@@ -276,7 +251,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster1.mcworld"
     },
     {
-      "name": "Titan Toilet Vs Shin",
+      "name": "Toilet Vs Shin",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/sontoil.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster2.mcworld"
     },
@@ -296,7 +271,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/monster3.mcworld"
     },
 	{
-      "name": "Spunky Magic Beats",
+      "name": "Spunky Beats",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/spunkymagic.png",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/spunkymagic.mcworld"
     },
@@ -321,7 +296,32 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/chimitho.mcworld"
     },
 	{
-      "name": "Pirates Of The Caribbean",
+      "name": "Upin Tadika Mesra",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/upinapin.jpeg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/upinapin.mcworld"
+    },
+	{
+      "name": "Nuansa Indonesia",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuandon.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuandon.mcworld"
+    },
+	{
+      "name": "Bus Pariwisata",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/mizubus.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/mizubus.mcworld"
+    },
+	{
+      "name": "Nuansa Ramadhan",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuanramad.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuanramad.mcworld"
+    },
+	{
+      "name": "Kereta MeyKorta",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/nuankakot.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/bocildo/nuankakot.mcworld"
+    },
+	{
+      "name": "Pirates Caribbean",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/piratcaribe.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/piratcaribe.mcworld"
     },
@@ -336,7 +336,7 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/zomapoca.mcworld"
     },
 	{
-      "name": "The Mimicer Horror",
+      "name": "The Mimicer",
       "image": "https://raw.githubusercontent.com/elisjaenudin/kamarang/main/mimicer.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/mimicer.mcworld"
     },
@@ -433,7 +433,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/gokudon.mcaddon"
     },
 	{
-      "name": "Doraemon",
+      "name": "Dorae mon",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/doradon.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/doradon.mcaddon"
     },
@@ -448,7 +448,7 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/mermereq.mcaddon"
     },
 	{
-      "name": "More Explosive TNT",
+      "name": "More TNT",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/moretnt.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/moretnt.mcaddon"
     },
@@ -508,12 +508,12 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/parasimon.mcaddon"
     },
 	{
-      "name": "Jackie FNAF Mimic",
+      "name": "Jackie FNAF",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/jackfnf.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/jackfnf.mcaddon"
     },
 	{
-      "name": "The Mimicer Addon",
+      "name": "The Mimicer",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/mimidon.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/bawang/mimidon.mcaddon"
     },
