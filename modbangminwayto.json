@@ -1,24 +1,29 @@
 {
   "worlds": [
 	{
-      "name": "Kawaii Pink House",
+      "name": "Kawaii House",
       "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/pinkrum.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/pinkrum.mcworld"
     },
 	{
-      "name": "Kawaii Pink Mansion",
+      "name": "Kawaii Mansion",
       "image": "https://raw.githubusercontent.com/elisjaenudin/warnawarni/main/piksion.jpg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/piksion.mcworld"
     },
 	{
-      "name": "Verity Smile",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/lokver.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
+      "name": "Zoo Tycoon",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/zotyco.jpg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/zotyco.mcworld"
     },
 	{
-      "name": "Stitch Lilo",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.jpg",
-      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.mcworld"
+      "name": "Anime Cat House",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/goroan/main/anincat.mcworld"
+    },
+	{
+      "name": "Aphmau House",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/aphous.jpeg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/aphous.mcworld"
     },
 	{
       "name": "Cherry Blossoms",
@@ -46,16 +51,6 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/snowvil.mcworld"
     },
 	{
-      "name": "Zoo Tycoon",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/zotyco.jpg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/zotyco.mcworld"
-    },
-	{
-      "name": "Aphmau House",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/aphous.jpeg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/aphous.mcworld"
-    },
-	{
       "name": "Farm Ville",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/farmvil.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/farmvil.mcworld"
@@ -81,14 +76,29 @@
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/delulife.mcworld"
     },
 	{
+      "name": "F.R.I.E.N.D",
+      "image": "https://raw.githubusercontent.com/kodizar/majula/main/frends.jpeg",
+      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/frends.mcworld"
+    },
+	{
       "name": "Animal World",
       "image": "https://raw.githubusercontent.com/kodizar/majula/main/animwo.jpeg",
       "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/animwo.mcworld"
     },
 	{
-      "name": "F.R.I.E.N.D",
-      "image": "https://raw.githubusercontent.com/kodizar/majula/main/frends.jpeg",
-      "file": "https://github.com/manawangsa/sukropak/releases/download/muncang/frends.mcworld"
+      "name": "Jurassic World",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/juraword.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/juraword.mcworld"
+    },
+	{
+      "name": "Verity Smile",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/lokver.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/vermuk.mcworld"
+    },
+	{
+      "name": "Stitch Lilo",
+      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/anabae/main/stitloh.mcworld"
     },
 	{
       "name": "One Block",
@@ -116,11 +126,6 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/finbuto.mcworld"
     },
 	{
-      "name": "Anime Cat House",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/catcraft.jpeg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/catcraft.mcworld"
-    },
-	{
       "name": "ANIMALS PRO",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/anmalpro.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/anmalpro.mcworld"
@@ -139,11 +144,6 @@
       "name": "Firefighter Roleplay",
       "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/firefigh.jpeg",
       "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/firefigh.mcworld"
-    },
-	{
-      "name": "Jurassic World",
-      "image": "https://raw.githubusercontent.com/amanbaeya/anabae/main/juraword.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/bocil/juraword.mcworld"
     },
 	{
       "name": "REALISM FORESTS",
