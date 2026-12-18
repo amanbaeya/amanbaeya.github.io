@@ -717,19 +717,14 @@
   ],
   "skins": [
     {
-      "name": "Legend",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/legend.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
+      "name": "Christmas skins",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/skimas.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/goroan/main/skimas.mcworld"
     },
 	{
-      "name": "Superhero",
-      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/herski.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/herski.mcpack"
-    },
-	{
-      "name": "Alien Hero",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/bensepul.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/bensepul.mcpack"
+      "name": "Youtuber Skins",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/skiyoutber.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/skiyoutber.mcpack"
     },
 	{
       "name": "1000+ Skins",
@@ -742,9 +737,19 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
     },
 	{
-      "name": "Youtuber Skins",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/skiyoutber.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/skiyoutber.mcpack"
+      "name": "Alien Hero",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/bensepul.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/bensepul.mcpack"
+    },
+	{
+      "name": "Superhero",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/herski.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/herski.mcpack"
+    },
+	{
+      "name": "Legend",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/legend.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
     }
   ]
 }
