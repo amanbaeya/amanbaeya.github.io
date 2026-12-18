@@ -717,14 +717,24 @@
   ],
   "skins": [
     {
-      "name": "Legend",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/legend.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
+      "name": "Christmas skins",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/skimas.jpg",
+      "file": "https://raw.githubusercontent.com/amanbaeya/goroan/main/skimas.mcworld"
+    },
+	{
+      "name": "Youtuber Skins",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/skiyoutber.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/skiyoutber.mcpack"
     },
 	{
       "name": "1000+ Skins",
       "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/cepeskir.jpg",
       "file": "https://github.com/manawangsa/paduwae/releases/download/burik/cepeskir.mcpack"
+    },
+	{
+      "name": "Ultra Anime",
+      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimsk.jpg",
+      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
     },
 	{
       "name": "Alien Hero",
@@ -737,14 +747,9 @@
       "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/herski.mcpack"
     },
 	{
-      "name": "Ultra Anime",
-      "image": "https://raw.githubusercontent.com/amanbaeya/goroan/main/ulanimsk.jpg",
-      "file": "https://github.com/amanbaeya/goroan/releases/download/hirup/ulanimsk.mcpack"
-    },
-	{
-      "name": "Youtuber Skins",
-      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/skiyoutber.jpg",
-      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/skiyoutber.mcpack"
+      "name": "Legend",
+      "image": "https://raw.githubusercontent.com/manawangsa/sukropak/main/legend.jpg",
+      "file": "https://github.com/manawangsa/paduwae/releases/download/burik/legend.mcpack"
     }
   ]
 }
