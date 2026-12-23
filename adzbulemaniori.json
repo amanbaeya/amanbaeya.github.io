@@ -1,13 +1,13 @@
 {
   "Gallon": [
     {
-	  "inters_home": "ca-app-pub-1254742205635626/",
-	  "inters_main": "ca-app-pub-1254742205635626/",
-	  "inters_play": "ca-app-pub-1254742205635626/",
-	  "inters_enter_world": "ca-app-pub-1254742205635626/",
-	  "inters_exit_world": "ca-app-pub-1254742205635626/",
-	  "inters_repeat_main": "ca-app-pub-1254742205635626/",
-	  "admob_openAd": "ca-app-pub-1254742205635626/",
+	  "inters_home": "ca-app-pub-1254742205635626/5745898578",
+	  "inters_main": "ca-app-pub-1254742205635626/5745898578",
+	  "inters_play": "ca-app-pub-1254742205635626/5745898578",
+	  "inters_enter_world": "ca-app-pub-1254742205635626/5745898578",
+	  "inters_exit_world": "ca-app-pub-1254742205635626/5745898578",
+	  "inters_repeat_main": "ca-app-pub-1254742205635626/5745898578",
+	  "admob_openAd": "ca-app-pub-1254742205635626/6504446473",
       "delay_home": 10000,
 	  "delay_main": 45000,
       "delay_repeat_main": 300000,
